@@ -1,11 +1,12 @@
 
 # who host my stuff? ****#2do !****
 
-- gh?
-- other svc?
-- owner?
-- country?
-- IP?
+- gh? -> [webcontainer-core](https://github.com/stackblitz/webcontainer-core)
+- other svc? seems "no"
+- owner? thats the question of the day  ;) ****#2do !****
+- country? ****#2do !****
+- IP? ****#2do !****
+- privacy level? (GDPR - certified?)
 
 ---
 # How does it work?
