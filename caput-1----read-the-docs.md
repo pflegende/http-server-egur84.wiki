@@ -4,6 +4,7 @@
 - gh? -> [webcontainer-core](https://github.com/stackblitz/webcontainer-core)
 - other svc? seems "no"
 - owner? thats the question of the day  ;) ****#2do !****
+- server-host: [2]: `... the Google Cloud ... sponsoring the servers that Turbo runs on! `
 - country? ****#2do !****
 - IP? ****#2do !****
 - privacy level? (GDPR - certified?)
@@ -11,8 +12,8 @@
 ---
 # How does it work?
 
-* https://developer.stackblitz.com/docs/guide/open-from-github#launching-a-script-on-project-load
-* https://medium.com/stackblitz-blog/introducing-turbo-5x-faster-than-yarn-npm-and-runs-natively-in-browser-cc2c39715403
+* [1] https://developer.stackblitz.com/docs/guide/open-from-github#launching-a-script-on-project-load
+* [2] https://medium.com/stackblitz-blog/introducing-turbo-5x-faster-than-yarn-npm-and-runs-natively-in-browser-cc2c39715403
 
 # something wrong?
 
