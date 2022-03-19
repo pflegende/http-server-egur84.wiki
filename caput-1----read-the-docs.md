@@ -14,6 +14,8 @@
 
 * [1] https://developer.stackblitz.com/docs/guide/open-from-github#launching-a-script-on-project-load
 * [2] https://medium.com/stackblitz-blog/introducing-turbo-5x-faster-than-yarn-npm-and-runs-natively-in-browser-cc2c39715403
+* [3] https://turbo.sh/install-scripts - seen in the "talking" install stackblitz
+
 
 # something wrong?
 
