@@ -15,7 +15,7 @@
 * [1] [stackblitz tutor/docs](https://developer.stackblitz.com/docs/guide/open-from-github#launching-a-script-on-project-load)
 * [1.1] [BLOG stackblitz Bytecode](https://blog.stackblitz.com)
 * [1.2] [Community stackblitz on discord](https://discord.com/invite/stackblitz)
-* [2] https://medium.com/stackblitz-blog/introducing-turbo-5x-faster-than-yarn-npm-and-runs-natively-in-browser-cc2c39715403
+* [2] [turbo.sh & stackblitz "natively-in-browser" on medium](https://medium.com/stackblitz-blog/introducing-turbo-5x-faster-than-yarn-npm-and-runs-natively-in-browser-cc2c39715403)
 * [3] https://turbo.sh/install-scripts - seen in the "talking" install stackblitz
 
 
